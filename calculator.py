@@ -11,7 +11,7 @@ class Calculator:
     def multiply(self, a: float, b: float) -> float:
         """Возвращает произведение двух чисел."""
         # БАГ ДЛЯ СТУДЕНТОВ: Захардкоженный результат
-        return 4.0
+        return a * b
 
     def divide(self, a: float, b: float) -> float:
         """Возвращает частное от деления a на b.
@@ -19,5 +19,5 @@ class Calculator:
         """
         # БАГ ДЛЯ СТУДЕНТОВ: Вместо исключения возвращает 0
         if b == 0:
-            return 0.0
+            return 
         return a / b
