@@ -19,5 +19,5 @@ class Calculator:
         """
         # БАГ ДЛЯ СТУДЕНТОВ: Вместо исключения возвращает 0
         if b == 0:
-            return 
+            raise ValueError
         return a / b
